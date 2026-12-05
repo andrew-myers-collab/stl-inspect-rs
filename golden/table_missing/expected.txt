@@ -1,0 +1,6 @@
+name                      format  triangles  shells  watertight  defects
+samples/cube.stl          ascii   12         1       yes         none
+samples/cube_hole.stl     ascii   10         1       no          open edges
+samples/flipped_face.stl  ascii   12         1       yes         orientation conflicts, inverted faces
+missing.stl               -       -          -       -           error: cannot open file
+4 files: 1 pass, 2 fail, 1 unreadable

@@ -1,0 +1,1 @@
+README of stl-inspect-cpp, section "Shells and mass properties (--props)", output from its GitHub Actions Linux GCC job. Input rebuilt by make_two_cubes.py.

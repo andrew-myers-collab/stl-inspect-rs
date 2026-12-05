@@ -1,0 +1,1 @@
+README of stl-inspect-cpp, section "Table output (--table FILE...)"; the unit test test_table checks the same text. Exit 2: a file cannot be read.

@@ -1,0 +1,1 @@
+README of stl-inspect-cpp, section "Weld across grid lines"; CTest cli_weld_near_merges (exit 0) and cli_weld_near_vertices (8 vertices).

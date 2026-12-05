@@ -1,0 +1,4 @@
+--size-table
+--build-volume
+300x300x300
+samples/cube.stl

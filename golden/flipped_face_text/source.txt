@@ -1,0 +1,1 @@
+README of stl-inspect-cpp, section "Sample output" (exit 1: defects found).

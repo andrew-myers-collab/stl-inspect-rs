@@ -1,0 +1,17 @@
+[package]
+name = "stl-inspect-rs"
+version = "0.1.0"
+edition = "2021"
+description = "STL and OBJ mesh checker for 3D print files (Rust port of stl-inspect-cpp)"
+license = "MIT"
+publish = false
+
+[lib]
+name = "stl_inspect"
+path = "src/lib.rs"
+
+[[bin]]
+name = "stl-inspect"
+path = "src/main.rs"
+
+[dependencies]

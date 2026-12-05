@@ -1,0 +1,1 @@
+README of stl-inspect-cpp, section "Triangle quality"; exit code from CTest cli_obj_clean (pyramid.obj passes).

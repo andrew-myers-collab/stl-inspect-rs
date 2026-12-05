@@ -1,0 +1,5 @@
+--table
+samples/cube.stl
+samples/cube_hole.stl
+samples/flipped_face.stl
+missing.stl

@@ -1,0 +1,1 @@
+error: samples/huge_coords.stl: coordinates too large for the weld grid (--weld-near)

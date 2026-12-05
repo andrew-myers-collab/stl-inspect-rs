@@ -1,0 +1,1 @@
+README of stl-inspect-cpp, section "Unit size table (--size-table)"; exit code from CTest cli_size_table_fits_exit.

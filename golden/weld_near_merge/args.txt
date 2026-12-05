@@ -1,0 +1,4 @@
+--weld
+0.01
+--weld-near
+samples/near_split.stl

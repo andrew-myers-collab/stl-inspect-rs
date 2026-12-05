@@ -1,0 +1,1 @@
+README of stl-inspect-cpp, section "Weld across grid lines" (error text, exit 2); CTest cli_weld_near_overflow and cli_weld_near_overflow_text. The "error: FILE: " prefix is the file_error format of the original main.cpp.

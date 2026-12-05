@@ -1,0 +1,6 @@
+--props
+--overhang
+45
+--build-volume
+25x25x25
+demo-out/two_cubes.stl

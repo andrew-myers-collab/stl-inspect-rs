@@ -1,0 +1,4 @@
+--weld
+0.001
+--weld-near
+samples/huge_coords.stl

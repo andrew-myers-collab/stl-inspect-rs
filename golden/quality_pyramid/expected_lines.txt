@@ -1,0 +1,3 @@
+  Edge length min/max:   9.2736185 / 14.1421356
+  Min angle:             45 deg
+  Sliver triangles:      0 (min angle below 1 deg)

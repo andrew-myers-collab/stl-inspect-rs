@@ -1,0 +1,18 @@
+File: samples/flipped_face.stl (ascii)
+  Triangles:             12
+  Unique vertices:       8
+  Edges:                 18
+  Bounding box min:      0 0 0
+  Bounding box max:      10 10 10
+  Size:                  10 x 10 x 10
+  Surface area:          600
+  Signed volume:         333.333333
+  Degenerate triangles:  0
+  Duplicate triangles:   0
+  Open edges:            0
+  Non-manifold edges:    0
+  Watertight:            yes
+  Orientation conflicts: 4
+  Inverted faces:        2
+  Normal mismatches:     0
+  Result:                FAIL (orientation conflicts, inverted faces)
