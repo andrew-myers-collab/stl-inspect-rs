@@ -1,5 +1,7 @@
 # stl-inspect-rs
 
+[![ci](https://github.com/andrew-myers-collab/stl-inspect-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/stl-inspect-rs/actions/workflows/ci.yml)
+
 A Rust port of `stl-inspect-cpp`, a command-line checker for 3D print mesh files.
 
 ## Problem
